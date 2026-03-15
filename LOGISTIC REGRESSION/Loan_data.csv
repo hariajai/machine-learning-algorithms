@@ -1,0 +1,25 @@
+age,gender,occupation,education_level,marital_status,income,credit_score,loan_status
+32,Male,Engineer,Bachelor's,Married,85000,720,Approved
+45,Female,Engineer,Master's,Single,62000,680,Approved
+28,Male,Student,High School,Single,25000,590,Denied
+37,Male,Engineer,Master's,Married,92000,750,Approved
+48,Female,Student,High School,Married,180000,820,Approved
+31,Female,Analyst,Bachelor's,Single,68000,690,Approved
+44,Male,Student,Master's,Married,95000,760,Approved
+27,Female,Photographer,Bachelor's,Single,52000,650,Denied
+34,Male,Engineer,Bachelor's,Married,88000,740,Approved
+30,Male,Student,Master's,Single,72000,700,Approved
+33,Female,Analyst,Bachelor's,Single,45000,630,Denied
+40,Male,Photographer,Associate's,Married,60000,690,Approved
+43,Female,Student,Master's,Married,90000,750,Approved
+27,Male,Photographer,Associate's,Single,40000,600,Denied
+32,Male,Analyst,Bachelor's,Married,95000,780,Approved
+29,Male,Student,Bachelor's,Single,30000,570,Denied
+35,Male,Engineer,Master's,Married,100000,770,Approved
+40,Male,Student,Bachelor's,Married,85000,740,Approved
+30,Female,Photographer,Master's,Single,58000,670,Approved
+36,Female,Engineer,Master's,Married,90000,740,Approved
+31,Male,Analyst,Bachelor's,Single,65000,680,Approved
+39,Male,Analyst,Master's,Married,100000,770,Approved
+30,Female,Photographer,Master's,Single,55000,650,Approved
+38,Male,Analyst,Associate's,Married,65000,700,Approved
